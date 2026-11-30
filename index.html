@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café mirabelle </title>
+    <link rel="stylesheet" href="/cafe-mirabelle/css/style.css">
+</head>
+
+<body>
+
+    <!-- en-tete -->
+    <header id="en-haut">
+        <p>Café Mirabelle</p>
+
+        <nav >
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">La carte</a></li>
+                <li><a href="#histoire">Infos pratiques</a></li>
+                <li><a href="#reservation">Réserver</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <!-- contenu principal -->
+    <main>
+
+        
+        <section id="accueil">
+
+            <p>Café de quartier · fait maison</p>
+
+            <h1>Un café, un gâteau, et le temps de souffler.</h1>
+
+            <p> Pâtisseries du jour, boissons chaudes et petite restauration, tout au long de la semaine.</p>
+
+            <a href="#reservation">Réserver une table</a>
+            <a href="#carte">Voir la carte</a>
+
+            <img src="/images/salle.jpg" alt="chocolat">
+        </section>
+
+        
+        <section id="histoire">
+
+            <h2>Notre histoire</h2>
+
+            <p> Le Café Mirabelle est né d'une envie simple : offrir un endroit chaleureux où l'on se retrouve entre voisins.</p>
+
+            <p> Nos gâteaux sont préparés chaque matin avec des produits de saison.</p>
+
+            <aside>
+
+                <h2>Horaires</h2>
+
+                <ul>
+                    <li>Lundi – vendredi : 8 h – 18 h</li>
+                    <li>Samedi : 9 h – 19 h</li>
+                    <li>Dimanche : 9 h – 13 h</li>
+                </ul>
+
+                <address>
+                    12 rue de l'Exemple,
+                    00000 Ville
+                </address>
+
+            </aside>
+
+        </section>
+
+            
+        <!-- la carte avec les prix des boissons/patisserie -->
+        <section id="carte">
+
+            <h2>La carte</h2>
+
+            <table>
+                <caption>Boissons et pâtisseries</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Produit</th>
+                        <th scope="col">Catégorie</th>
+                        <th scope="col">Prix</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Espresso</td>
+                        <td>Boisson chaude</td>
+                        <td>2,00 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chocolat chaud</td>
+                        <td>Boisson chaude</td>
+                        <td>3,50 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tarte à la mirabelle</td>
+                        <td>Pâtisserie</td>
+                        <td>4,50 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cookie maison</td>
+                        <td>Pâtisserie</td>
+                        <td>2,50 €</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- galerie avec toutes les images -->
+        <section id="galerie">
+
+            <h2>Galerie</h2>
+
+            <ul>
+                <li>
+                    <img src="/images/cookies.jpg" alt="différentes saveurs de cookies">
+                </li>
+
+                <li>
+                    <img src="/images/rose.jpg" alt="machine a cafe rose">
+                </li>
+
+                <li>
+                    <img src="/images/boisson2.jpg" alt="boissons chaudes en train d'etre preparées">
+                </li>
+
+                <li>
+                    <img src="/images/machine.jpg" alt="machines a café avec les goblets">
+                </li>
+
+                <li>
+                    <img src="/images/boisson.jpg" alt="des boissons froides et un café chaud">
+                </li>
+
+                <li>
+                    <img src="/images/patisseries.jpg" alt="Des pâtisseries maison">
+                </li>
+            </ul>
+
+        
+        </section>
+
+        <!-- formulaire -->
+        <section id="reservation">
+
+            <h2>Réserver une table</h2>
+
+            <p>Les champs marqués d'une étoile (*) sont obligatoires.</p>
+
+            <form action="#" method="post">
+
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+                
+                <label for="email">Adresse e-mail *</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="date">Date * </label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="nombre">Nombre de personne *</label>
+                <input type="number" id="nombre"  name="nombre" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" ></textarea>
+
+                <button type="submit">Envoyer la demande</button>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- pied de page -->
+    <footer>
+
+    
+
+        <section>
+            <h2>Infos pratiques</h2>
+
+            <p>Café Mirabelle</p>
+
+            <p>Café de quartier · fait maison</p>
+
+            <img src="/images/facade-800.jpg" alt="">
+
+        
+        </section>
+
+        <section>
+            <h2>adresse</h2>
+            <address>
+                12 rue de l'Exemple,
+                00000 Ville
+            </address>
+
+            <p>Téléphone :<a href="tel:0000000000">00 00 00 00 00</a></p>
+
+            <p>E-mail :<a href="mailto:contact@example.com">contact@example.com</a></p>
+
+        </section>
+
+        
+        <section>
+            <h2>Horaires</h2>
+
+            <ul>
+                <li>Lun. – ven. : 8 h – 18 h</li>
+                <li>Samedi : 9 h – 19 h</li>
+                <li>Dimanche : 9 h – 13 h</li>
+            </ul>
+        </section>
+
+        
+        <section>
+            <h2>Nous trouver</h2>
+
+            <img src="/images/plan-800.jpg" alt="localisation du café">
+        
+        </section>
+        <p>© 2026 Café Mirabelle</p>
+
+        <a href="mentions-legales.html">Mentions légales</a>
+
+        <a href="#en-haut">Retour en haut</a>
+
+    </footer>
+
+</body>
+</html>
